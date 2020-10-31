@@ -25,6 +25,8 @@ After successful flashing of Raspbian, again mount the SD card and ignore all th
 
 Also if you wish to access pi over ssh create a blank file name ssh in the BOOT partition.
 
+![](https://1.bp.blogspot.com/-Jb20yN6BWmA/WKAl2kkdPQI/AAAAAAAAWqE/-f3632YwRP803KSQLl8GM9ztt-j8kMbSQCLcB/s1600/put-ssh-on-boot-partition-raspbian-jessie.png)
+
 Save the changes and eject the card.
 
 ## 3. Connecting USB-TTL converter and Pi
