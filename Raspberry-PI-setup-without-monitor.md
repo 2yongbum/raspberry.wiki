@@ -1,5 +1,8 @@
-https://learn.sparkfun.com/tutorials/headless-raspberry-pi-setup/all
-https://medium.com/@swarnakar.ani24/setting-up-headless-raspberry-pi-using-uart-pins-10e775cb5a7a
+This page is based on   
+https://learn.sparkfun.com/tutorials/headless-raspberry-pi-setup/all  
+https://medium.com/@swarnakar.ani24/setting-up-headless-raspberry-pi-using-uart-pins-10e775cb5a7a  
+https://kevinko.tistory.com/29
+
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/7/6/0/Headless_RPi_Tutorial-02.jpg)
 
@@ -45,5 +48,35 @@ Power on your pi and you will see kernel messages and after booting it will ask 
 
 ![](https://miro.medium.com/max/661/1*cBKoAgVia18jIt1RLZEE8Q.jpeg)
 
-Voilaaa! now you can connect to wifi by running the sudo raspi-config and selecting Network and then Wifi.
-If your intranet doesn’t have user isolation enabledthen you can access pi using the ip address of pi and putty.
+## 5. Wifi setting
+There are two methods to setup wifi.  
+Now you can connect to wifi by running the sudo raspi-config and selecting Network and then Wifi.
+### Method1: raspi-config
+
+![](https://t1.daumcdn.net/cfile/tistory/992309475B4211FC2C)  
+![](https://t1.daumcdn.net/cfile/tistory/991222475B4211FD2E)  
+![](https://t1.daumcdn.net/cfile/tistory/997DEC475B4211FD25)
+
+OR
+### Method2: Edit config
+You can set up wifi by editing wpa_supplicant.conf file
+
+vi /etc/wpa_supplicant/wpa_supplicant.conf  
+or  
+nano /etc/wpa_supplicant/wpa_supplicant.conf  
+
+
+![](https://t1.daumcdn.net/cfile/tistory/995F834F5B4213E433)
+
+After setup reboot raspberry.
+
+## 6. Check IP address
+
+ifconfig
+
+![](https://t1.daumcdn.net/cfile/tistory/99F70B495B42208425)
+
+
+## 7. SSH with IP address
+
+![](https://t1.daumcdn.net/cfile/tistory/996F25495B4221241D)
