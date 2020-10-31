@@ -35,6 +35,8 @@ But, in this method we will be using a simple USB-TTL converter or module to int
 
 ![](https://miro.medium.com/max/500/1*7-dEskbPqJ_bc6jDmRCmog.jpeg)
 
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/7/6/0/Raspberry_Pi_Serial_Connections.png)
+
 Remark : USB-TTL converters are based on CP2102 or PL-2303 ICs . Recently to stop counterfeits of PL-2303 the prolofic technology made all the cheap copies of PL-2303 garbage by some signature check in driver. There is a hack available, will post link for that in the bottom.
 Raspberry pi gpio headers have UART pins as shown in image. For more detailed information about these pins and other refer to https://pinout.xyz/pinout/uart .
 https://pinout.xyz/pinout/uart
