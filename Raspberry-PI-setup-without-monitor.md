@@ -33,6 +33,9 @@ Save the changes and eject the card.
 Since we are setting up a headless we need something to display output or send input to it. One another way of setting up headless pi is enabling ssh and creating wpa_supplicant.conf file to connect it to a Wifi network and the login remotely using ssh to complete the setup.
 But, in this method we will be using a simple USB-TTL converter or module to interact with raspberry pi . You can find it for cheap on amazon or local DIY shop.
 
+You may need to install USB driver.  
+https://www.usb-drivers.org/ft232r-usb-uart-driver.html
+
 ![](https://miro.medium.com/max/500/1*7-dEskbPqJ_bc6jDmRCmog.jpeg)
 
 ![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/7/6/0/Raspberry_Pi_Serial_Connections.png)
